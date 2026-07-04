@@ -1,0 +1,23 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platform-generated files
+android/
+ios/
+linux/
+macos/
+web/
+windows/
+
+# Local environment
+.env
+*.log
